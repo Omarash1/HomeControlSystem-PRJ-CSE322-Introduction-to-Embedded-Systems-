@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App icon: white house on a blue circle -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#1E63D6"
+        android:pathData="M24,0A24,24 0,1 1,24,48A24,24 0,1 1,24,0z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,11L9,24h4v13h8v-8h6v8h8V24h4z" />
+</vector>

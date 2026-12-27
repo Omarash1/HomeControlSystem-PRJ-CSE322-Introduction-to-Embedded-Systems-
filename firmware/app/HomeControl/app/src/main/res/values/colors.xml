@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#F2F5F9</color>
+    <color name="card">#FFFFFF</color>
+    <color name="line">#E2E7EE</color>
+    <color name="primary">#1E63D6</color>
+    <color name="button">#1E63D6</color>
+    <color name="icon_blue">#1E63D6</color>
+    <color name="primary_dark">#164CA8</color>
+    <color name="text">#1B2430</color>
+    <color name="muted">#6B7787</color>
+    <color name="ok">#1E9E57</color>
+    <color name="bad">#D93545</color>
+    <color name="warn">#E08A00</color>
+    <color name="idle">#A0AABA</color>
+</resources>

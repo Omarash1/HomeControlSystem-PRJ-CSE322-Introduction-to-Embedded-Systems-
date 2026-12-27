@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Used when the phone is in dark mode -->
+<resources>
+    <color name="bg">#10151C</color>
+    <color name="card">#1A212B</color>
+    <color name="line">#2C3542</color>
+    <color name="primary">#7FB0FF</color>
+    <color name="primary_dark">#10151C</color>
+    <color name="text">#E8EDF4</color>
+    <color name="muted">#9AA7B8</color>
+    <color name="ok">#4CC984</color>
+    <color name="bad">#F0616D</color>
+    <color name="warn">#F2A93B</color>
+    <color name="idle">#5E6A7A</color>
+</resources>
